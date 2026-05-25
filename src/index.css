@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+  
+  --color-primary-sage: #4c6243;
+  --color-primary-sage-container: #647b5a;
+  --color-primary-sage-fixed: #d1eac2;
+  --color-secondary-terracotta: #8b4e36;
+  --color-secondary-terracotta-container: #feae90;
+  --color-tertiary-sand: #e9e1d7;
+  --color-tertiary-dark: #605b54;
+  --color-brand-bg: #f9faf2;
+  
+  --color-brand-lowest: #ffffff;
+  --color-brand-low: #f3f4ed;
+  --color-brand-container: #edefe7;
+  --color-brand-high: #e7e9e1;
+  --color-brand-highest: #e1e3dc;
+  
+  --color-brand-on-surface: #191c18;
+  --color-brand-on-surface-variant: #444840;
+  --color-brand-outline: #74786f;
+  --color-brand-outline-variant: #c4c8bd;
+  --color-brand-error: #ba1a1a;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-on-surface);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Elegant scrollbar for components or categories list */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #c4c8bd;
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #74786f;
+}

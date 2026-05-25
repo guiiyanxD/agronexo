@@ -1,0 +1,6 @@
+{
+  "name": "AgroNexo",
+  "description": "Plataforma B2B para conectar productores agrícolas locales con compradores corporativos y fletes logísticos en Costa Rica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
